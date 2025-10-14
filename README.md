@@ -2,7 +2,7 @@
 
 An AI-driven solution addressing **UN SDG 3: Good Health and Well-being** through machine learning-based disease outbreak prediction using health data.
 
-![Project Preview](https://lovable.dev/projects/a26a7af4-eaf4-49f0-ad14-af6f013d782b)
+
 
 ## 🎯 Project Overview
 
@@ -185,12 +185,4 @@ This project is open-source and available for educational and humanitarian purpo
 
 Contributions are welcome! This project aims to improve global health outcomes through collaborative development.
 
-## 📞 Contact
 
-Built with [Lovable](https://lovable.dev) for global health security.
-
----
-
-**Project URL**: https://lovable.dev/projects/a26a7af4-eaf4-49f0-ad14-af6f013d782b
-
-**Made with ❤️ for UN SDG 3: Good Health and Well-being**
