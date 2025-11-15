@@ -1,5 +1,7 @@
 # Disease Outbreak Prediction System
 
+![Banner](public/banner.png)
+
 An AI-driven solution addressing **UN SDG 3: Good Health and Well-being** through machine learning-based disease outbreak prediction using health data.
 
 
